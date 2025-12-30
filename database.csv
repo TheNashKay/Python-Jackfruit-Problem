@@ -1,0 +1,287 @@
+MOVIE ID ,TITLE,GENRE,IMDb RATING,YEAR OF RELEASE,DURATION,DIRECTOR,DESCRIPTION
+EN001,The Dark Knight,Action/Crime,9,2008,2 Hrs 32 Min,Christopher Nolan,"Batman faces the Joker, a criminal mastermind who seeks to unleash chaos on Gotham."
+EN002,Inception,Sci-Fi/Action,8.8,2010,2 Hrs 28 Min,Christopher Nolan,A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into a target's subconscious.
+EN003,Avengers: Endgame,Superhero/Action,8.4,2019,3 Hrs 2 Min,Anthony Russo,The remaining Avengers attempt to reverse the destruction caused by Thanos in a final showdown.
+EN004,Pulp Fiction,Crime/Drama,8.9,1994,2 Hrs 34 Min,Quentin Tarantino,"The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+EN005,The Shawshank Redemption,Drama,9.3,1994,2 Hrs 22 Min,Frank Darabont,"Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency."
+EN006,Spider-Man: No Way Home,Superhero/Action,8.2,2021,2 Hrs 28 Min,Jon Watts,"Peter Parker seeks Doctor Strange's help to make his identity a secret again, but the spell goes horribly wrong."
+EN007,The Matrix,Sci-Fi/Action,8.7,1999,2 Hrs 16 Min,Lana Wachowski,A computer programmer learns about the true nature of his reality and his role in the war against its controllers.
+EN008,Forrest Gump,Drama/Romance,8.8,1994,2 Hrs 22 Min,Robert Zemeckis,The life story of an Alabama man with a low IQ who witnesses and unwittingly influences several defining historical moments in the 20th century.
+EN009,Mission: Impossible - Fallout,Action/Thriller,7.7,2018,2 Hrs 27 Min,Christopher McQuarrie,"Ethan Hunt and his IMF team race against time after a mission goes wrong, forcing them to confront deadly assassins and a moral dilemma."
+EN0010,Joker,Crime/Drama,8.4,2019,2 Hrs 2 Min,Todd Phillips,"A mentally troubled comedian is disregarded by society and begins a slow descent into madness, becoming the infamous criminal mastermind."
+EN0011,Dune,Sci-Fi/Adventure,8,2021,2 Hrs 35 Min,Denis Villeneuve,A noble family is entrusted with the protection of the most valuable asset in the galaxy on a dangerous desert planet.
+EN0012,Guardians of the Galaxy,Superhero/Sci-Fi,8,2014,2 Hrs 1 MIn,James Gunn,A group of intergalactic criminals must unite to stop a fanatical warrior from taking control of the universe.
+EN0013,The Godfather,Crime/Drama,9.2,1972,2 Hrs 55 Min,Francis Ford Coppola,The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.
+EN0014,Fast & Furious 6,Action/Thriller,7,2013,2 Hrs 10 Min,Justin Lin,"Hobbs enlists Dom and his crew to take down a rival mercenary organization whose second-in-command is Dom's supposedly dead lover, Letty."
+EN0015,Interstellar,Sci-Fi/Adventure,8.7,2014,2 Hrs 49 Min,Christopher Nolan,A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.
+EN0016,Mad Max: Fury Road,Action/Sci-Fi,8.1,2015,2 Hrs 0 Min,George Miller,"In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler with the aid of a group of female prisoners and a drifter named Max."
+EN0017,Parasite,Comedy/Thriller,8.5,2019,2 Hrs 12 Min,Bong Joon-ho,Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim family.
+EN0018,The Wolf of Wall Street,Biography/Comedy,8.2,2013,3 Hrs 0 Min,Martin Scorsese,"Based on the true story of Jordan Belfort, from his rise to a wealthy stockbroker living the high life to his fall involving crime, corruption, and the federal government."
+EN0019,No Time to Die,Action/Spy,7.3,2021,2 Hrs 43 Min,Cary Joji Fukunaga,"James Bond returns to active service to rescue a kidnapped scientist, leading him onto the trail of a mysterious villain armed with dangerous new technology."
+EN0020,Arrival,Sci-Fi/Drama,7.9,2016,1 Hrs 56 Min,Denis Villeneuve,A linguist is recruited by the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.
+EN0021,Titanic,Romance/Drama,7.9,1997,3 Hrs 14 Min,James Cameron,"A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic."
+EN0022,The Revenant,Adventure/Drama,8,2015,2 Hrs 36 Min,Alejandro G. Inarritu,A frontiersman on a fur trapping expedition fights for survival after being mauled by a bear and left for dead by members of his own hunting team.
+EN0023,Toy Story,Animation/Comedy,8.3,1995,1 Hrs 21 Min,John Lasseter,A cowboy doll is profoundly threatened and jealous when a new spaceman action figure arrives and usurps his place as the favorite toy.
+EN0024,Gladiator,Action/Drama,8.5,2000,2 Hrs 35 Min,Ridley Scott,A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.
+EN0025,Doctor Strange in the Multiverse of Madness,Superhero/Horror,6.9,2022,2 Hrs 6 Min,Sam Raimi,Doctor Strange confronts alternate realities and dangerous adversaries to protect a mysterious new ally.
+EN0026,Jurassic Park,Sci-Fi/Adventure,8.2,1993,2 Hrs 7 Min,Steven Spielberg,A pragmatic paleontologist is touring an almost complete theme park of cloned dinosaurs when the power goes out and the creatures escape.
+EN0027,Eternal Sunshine of the Spotless Mind,Sci-Fi/Romance,8.3,2004,1 Hrs 48 Min,Michel Gondry,"An estranged couple undergoes a procedure to erase each other from their memories, only to discover their true feelings."
+EN0028,Leon: The Professional,Action/Crime,8.5,1994,1 Hrs 50 Min,Luc Besson,"A professional hitman reluctantly takes in a twelve-year-old girl after her family is murdered, teaching her the tricks of his trade."
+EN0029,The Silence of the Lambs,Thriller/Horror,8.6,1991,1 Hrs 58 Min,Jonathan Demme,A young FBI trainee seeks the help of an incarcerated cannibalistic killer to catch another serial killer known as Buffalo Bill.
+EN0030,Whiplash,Drama/Musical,8.5,2014,1 Hrs 46 Min,Damien Chazelle,A promising young drummer enrolls in a cutthroat music conservatory where he encounters a relentlessly demanding instructor.
+EN0031,Spirited Away,Animation/Fantasy,8.6,2001,2 Hrs 5 Min,Hayao Miyazaki,"A young girl wanders into a world inhabited by gods, witches, and spirits, and where humans are changed into beasts."
+EN0032,Casablanca,Romance/War,8.5,1942,1 Hrs 42 Min,Michael Curtiz,"An American expatriate in Casablanca must choose between his love for a woman and helping her husband, a Czech resistance leader, escape the Nazis."
+EN0033,Die Hard,Action/Thriller,8.2,1988,2 Hrs 12 Min,John McTiernan,"A New York cop visits his estranged wife and her office party, which is disrupted by a group of terrorists."
+EN0034,E.T. the Extra-Terrestrial,Sci-Fi/Family,7.9,1982,1 Hrs 55 Min,Steven Spielberg,A troubled child summons the courage to help a friendly alien escape Earth and return to his home planet.
+EN0035,The Grand Budapest Hotel,Comedy/Adventure,8.1,2014,1 Hrs 39 Min,Wes Anderson,The adventures of a legendary concierge at a famous European hotel between the wars and his young protigee.
+EN036,Disaster Movie,Comedy,2,2008,1 Hrs 27 Min,Jason Friedberg,A group of friends struggle to survive a series of natural disasters and catastrophic events.
+EN037,Manos: The Hands of Fate,Horror,2,1966,1 Hrs 10 Min,Harold P. Warren,"""A family gets lost on the road and stumbles upon a hidden, underground, devil-worshiping cult."""
+EN038,Birdemic: Shock and Terror,Horror/Thriller,2,2010,1 Hrs 30 Min,James Nguyen,A horde of mutated birds descends upon the quiet town of Half Moon Bay.
+EN039,Superbabies: Baby Geniuses 2,Comedy/Family,2,2004,1 Hrs 28 Min,Bob Clark,A group of smart-talking toddlers find themselves at the center of a media mogul's experiment.
+EN040,The Hottie & the Nottie,Comedy/Romance,2,2008,1 Hrs 31 Min,Tom Putnam,"""A man moves to L.A. to find his childhood crush, but she refuses to date him unless he finds a suitor for her ugly friend."""
+EN041,House of the Dead,Action/Horror,2.1,2003,1 Hrs 30 Min,Uwe Boll,"""A group of college students travels to a mysterious island for a rave, only to be taken over by bloodthirsty zombies."""
+EN042,From Justin to Kelly,Musical/Romance,2.1,2003,1 Hrs 21 Min,Robert Iscove,A waitress from Texas and a college student from Pennsylvania meet during spring break in Fort Lauderdale.
+EN043,Going Overboard,Comedy,2,1989,1 Hrs 39 Min,Valerie Breiman,A struggling young comedian takes a menial job on a cruise ship hoping for his big chance.
+EN044,Son of the Mask,Comedy/Fantasy,2.2,2005,1 Hrs 34 Min,Lawrence Guterman,"""Tim Avery, an aspiring cartoonist, finds himself in a predicament when his dog stumbles upon the mask of Loki."""
+EN045,Epic Movie,Comedy/Adventure,2.4,2007,1 Hrs 26 Min,Jason Friedberg,"""A spoof on previous years' epic movies, following four orphans on an epic adventure."""
+EN046,Meet the Spartans,Comedy,2.8,2008,1 Hrs 27 Min,Jason Friedberg,"""A parody of the movie '300', following Leonidas and his army of 13 Spartans to defend their homeland."""
+EN047,Alone in the Dark,Horror/Sci-Fi,2.4,2005,1 Hrs 36 Min,Uwe Boll,Paranormal investigator Edward Carnby seeks to uncover the truth behind a mysterious island.
+EN048,Dragonball Evolution,Action/Adventure,2.5,2009,1 Hrs 25 Min,James Wong,The young warrior Son Goku sets out on a quest to collect a set of seven magical orbs.
+EN049,Battlefield Earth,Action/Sci-Fi,2.5,2000,1 Hrs 57 Min,Roger Christian,"""In the year 3000, humanity is no match for the Psychlos, a manipulative race of aliens."""
+EN050,Gigli,Comedy/Crime,2.6,2003,2 Hrs 1 Min,Martin Brest,Larry Gigli is assigned to kidnap the mentally challenged younger brother of a powerful federal prosecutor.
+EN051,Jack and Jill,Comedy,3.3,2011,1 Hrs 31 Min,Dennis Dugan,"""Family guy Jack Sadelstein prepares for the annual event he dreads: the Thanksgiving visit of his twin sister, Jill."""
+EN052,Cats,Musical/Fantasy,2.8,2019,1 Hrs 50 Min,Tom Hooper,A tribe of cats called the Jellicles must decide yearly which one will ascend to the Heaviside Layer.
+EN053,The Last Airbender,Action/Adventure,4,2010,1 Hrs 43 Min,M. Night Shyamalan,A young boy known as the Avatar must master the four elements to save the world.
+EN054,Batman & Robin,Action/Sci-Fi,3.7,1997,2 Hrs 5 Min,Joel Schumacher,Batman and Robin try to keep their relationship together even as they must stop Mr. Freeze and Poison Ivy.
+EN055,Catwoman,Action/Crime,3.4,2004,1 Hrs 44 Min,Pitof,"""A shy woman endowed with the speed, reflexes, and senses of a cat walks a thin line between criminal and hero."""
+EN056,The Room,Drama,3.6,2003,1 Hrs 39 Min,Tommy Wiseau,Johnny is a successful banker whose fiancÃ©e gets bored with him and decides to seduce his best friend.
+EN057,Troll 2,Comedy/Fantasy,2.9,1990,1 Hrs 35 Min,Claudio Fragasso,A family is pursued by goblins who want to eat them after turning them into plants.
+EN058,Foodfight!,Animation/Action,2,2012,1 Hrs 31 Min,Lawrence Kasanoff,The mascots of the supermarket come to life at night and must fight the evil Brand X.
+EN059,Norm of the North,Animation/Adventure,3.4,2016,1 Hrs 30 Min,Trevor Wall,A polar bear of many words must stop a wealthy developer from building condos in the Arctic.
+EN060,The Emoji Movie,Animation/Comedy,3.4,2017,1 Hrs 26 Min,Tony Leondis,"""Gene, a multi-expressional emoji, sets out on a journey to become a normal emoji."""
+EN061,Holmes & Watson,Comedy/Mystery,3.9,2018,1 Hrs 30 Min,Etan Cohen,A humorous take on Arthur Conan Doyle's classic mysteries featuring Sherlock Holmes and Doctor Watson.
+EN062,The Love Guru,Comedy/Sport,3.8,2008,1 Hrs 27 Min,Marco Schnabel,"""Pitka, an American raised in India, attempts to help a hockey player get his wife back."""
+EN063,Mortal Kombat: Annihilation,Action/Fantasy,3.6,1997,1 Hrs 35 Min,John R. Leonetti,A group of martial arts warriors have only six days to save the Earth from an extra-dimensional invasion.
+EN064,Speed 2: Cruise Control,Action/Thriller,3.9,1997,2 Hrs 1 Min,Jan de Bont,A computer hacker breaks into the computer system of the Seabourn Legend cruise liner and sets it on a collision course.
+EN065,Superman IV: The Quest for Peace,Action/Sci-Fi,3.7,1987,1 Hrs 30 Min,Sidney J. Furie,"""The Man of Steel crusades for nuclear disarmament and meets Lex Luthor's latest creation, Nuclear Man."""
+EN066,Jaws: The Revenge,Adventure/Horror,3,1987,1 Hrs 29 Min,Joseph Sargent,Chief Brody's widow believes that a shark is seeking revenge on her family.
+EN067,Steel,Action/Sci-Fi,2.9,1997,1 Hrs 37 Min,Kenneth Johnson,A metallurgist designs a suit of armor to fight crime and becomes the superhero Steel.
+EN068,Kazaam,Comedy/Family,3.1,1996,1 Hrs 33 Min,Paul Michael Glaser,"""A young boy accidentally releases a 5,000-year-old genie from a boombox."""
+EN069,Glitter,Drama/Musical,2.4,2001,1 Hrs 44 Min,Vondie Curtis-Hall,A young singer dates a disc jockey who helps her get into the music business.
+EN070,Crossroads,Drama/Romance,3.6,2002,1 Hrs 33 Min,Tamra Davis,"""Three childhood best friends, and a guy they just met, take a road trip across the country."""
+EN071,United Passions,Drama,2.1,2014,1 Hrs 50 Min,FrÃ©dÃ©ric Auburtin,The story of the creation of the World Cup and the three men who helped turn it into a reality.
+EN072,Saving Christmas,Comedy/Family,2,2014,1 Hrs 19 Min,Darren Doane,Kirk is enjoying the annual Christmas party extravaganza thrown by his sister until he realizes he needs to help Christian.
+EN073,Left Behind,Thriller/Sci-Fi,3.1,2014,1 Hrs 50 Min,Vic Armstrong,A small group of survivors are left behind after millions of people suddenly vanish and the world is plunged into chaos.
+EN074,The Haunting of Sharon Tate,Horror/Thriller,2.8,2019,1 Hrs 34 Min,Daniel Farrands,"""Pregnant with director Roman Polanski's child, Sharon Tate becomes plagued by terrifying premonitions."""
+EN075,The Wicker Man,Horror/Mystery,3.8,2006,1 Hrs 42 Min,Neil LaBute,A sheriff investigating the disappearance of a young girl from a small island discovers a larger mystery.
+EN076,Spy Kids 4: All the Time in the World,Action/Comedy,3.5,2011,1 Hrs 29 Min,Robert Rodriguez,"""A retired spy is called back into action, and to bond with her new step-children, she invites them along."""
+EN077,Scary Movie 5,Comedy,3.5,2013,1 Hrs 26 Min,Malcolm D. Lee,A couple begin to experience some unusual activity after bringing their lost nieces and nephew home.
+EN078,Dumb and Dumberer: When Harry Met Lloyd,Comedy,3.4,2003,1 Hrs 25 Min,Troy Miller,"""A prequel to the 1994 film, explaining how Harry and Lloyd met in high school."""
+EN079,Paul Blart: Mall Cop 2,Action/Comedy,4.4,2015,1 Hrs 34 Min,Andy Fickman,"""After six years of keeping our malls safe, Paul Blart earns a well-deserved vacation."""
+EN080,Exorcist II: The Heretic,Horror,3.8,1977,1 Hrs 57 Min,John Boorman,A teenage girl once possessed by a demon finds that it still lurks within her.
+EN081,Highlander II: The Quickening,Action/Sci-Fi,4.2,1991,1 Hrs 31 Min,Russell Mulcahy,MacLeod must save the world from the shield he created to protect the Earth's ozone layer.
+EN082,Mac and Me,Sci-Fi/Family,3.4,1988,1 Hrs 39 Min,Stewart Raffill,A mysterious alien creature escapes from NASA and befriends a young boy in a wheelchair.
+EN083,Sharknado,Action/Sci-Fi,3.3,2013,1 Hrs 26 Min,Anthony C. Ferrante,"""When a freak hurricane swamps Los Angeles, thousands of sharks terrorize the waterlogged populace."""
+EN084,Morbius,Action/Horror,5.2,2022,1 Hrs 44 Min,Daniel Espinosa,"""Biochemist Michael Morbius tries to cure himself of a rare blood disease, but infects himself with vampirism."""
+EN085,Jeepers Creepers: Reborn,Horror/Thriller,2.5,2022,1 Hrs 28 Min,Timo Vuorensola,Laine and her boyfriend experience disturbing visions associated with the town's past and the Creeper.
+EN086,Twilight,Drama/Fantasy,5.6,2008,2 Hrs 2 Min,Catherine Hardwicke,A teenage girl risks everything when she falls in love with a vampire.
+EN087,The Twilight Saga: New Moon,Drama/Fantasy,5.6,2009,2 Hrs 10 Min,Chris Weitz,"""Edward leaves Bella after an attack that nearly claimed her life, and in her depression she falls into yet another paranormal relationship."""
+EN088,Transformers: Revenge of the Fallen,Action/Sci-Fi,5.9,2009,2 Hrs 30 Min,Michael Bay,"""Sam Witwicky leaves the Autobots behind for a normal life, but when his mind is filled with cryptic symbols, the Decepticons target him."""
+EN089,Suicide Squad,Action/Adventure,5.9,2016,2 Hrs 3 Min,David Ayer,A secret government agency recruits some of the most dangerous incarcerated super-villains to form a defensive task force.
+EN090,Justice League,Action/Adventure,6.1,2017,2 Hrs,Zack Snyder,"""Fueled by his restored faith in humanity and inspired by Superman's selfless act, Bruce Wayne enlists the help of his new-found ally, Diana Prince."""
+EN091,Green Lantern,Action/Sci-Fi,5.6,2011,1 Hrs 54 Min,Martin Campbell,Reckless test pilot Hal Jordan is granted an alien ring that bestows him with otherworldly powers that induct him into an intergalactic police force.
+EN092,Fantastic Four,Action/Adventure,5.7,2005,1 Hrs 46 Min,Tim Story,"""A group of astronauts gain superpowers after a cosmic radiation exposure and must use them to oppose the plans of their enemy, Doctor Victor Von Doom."""
+EN093,Clash of the Titans,Action/Adventure,5.8,2010,1 Hrs 46 Min,Louis Leterrier,"""Perseus, demigod, son of Zeus, battles the minions of the underworld to stop them from conquering Olympus and Earth."""
+EN094,Pearl Harbor,Action/Drama,6.2,2001,3 Hrs 3 Min,Michael Bay,A tale of war and romance mixed in with history. The story follows two lifelong friends and a beautiful nurse who are caught up in the horror of an infamous Sunday morning in 1941.
+EN095,2012,Action/Adventure,5.8,2009,2 Hrs 38 Min,Roland Emmerich,A frustrated writer struggles to keep his family alive when a series of global catastrophes threatens to annihilate humankind.
+EN096,Godzilla,Action/Sci-Fi,5.6,1998,2 Hrs 19 Min,Roland Emmerich,"""A giant, reptilian monster surfaces, leaving destruction in its wake as it strides into New York City."""
+EN097,Wild Wild West,Action/Comedy,5.6,1999,1 Hrs 46 Min,Barry Sonnenfeld,"""The two best special agents in the Wild West must save President Grant from the clutches of a diabolical, wheelchair-bound steampunk inventor."""
+EN098,Waterworld,Action/Adventure,6.3,1995,2 Hrs 15 Min,Kevin Reynolds,"""In a future where the polar ice-caps have melted and Earth is underwater, a mutated mariner fights starvation and outlaw smokers to help a woman and a young girl try to find dry land."""
+EN099,John Carter,Action/Adventure,6.6,2012,2 Hrs 12 Min,Andrew Stanton,"""Transported to Barsoom, a Civil War vet discovers a barren planet inhabited by 12-foot tall barbarians."""
+EN100,Prince of Persia: The Sands of Time,Action/Fantasy,6.6,2010,1 Hrs 56 Min,Mike Newell,A young fugitive prince and princess must stop a villain who unknowingly threatens to destroy the world with a special dagger.
+EN101,Alice in Wonderland,Adventure/Family,6.4,2010,1 Hrs 48 Min,Tim Burton,"""Nineteen-year-old Alice returns to the magical world from her childhood adventure, where she reunites with her old friends and learns of her true destiny."""
+EN102,Maleficent,Action/Adventure,6.9,2014,1 Hrs 37 Min,Robert Stromberg,"""A vengeful fairy is driven to curse an infant princess, only to discover that the child may be the one person who can restore peace to their troubled land."""
+EN103,Oz the Great and Powerful,Adventure/Family,6.3,2013,2 Hrs 10 Min,Sam Raimi,A small-time magician arrives in an enchanted land and is forced to decide if he will be a good man or a great one.
+EN104,Snow White and the Huntsman,Action/Adventure,6.1,2012,2 Hrs 7 Min,Rupert Sanders,"""In a twist to the fairy tale, the Huntsman ordered to take Snow White into the woods to be killed winds up becoming her protector and mentor in a quest to vanquish the Evil Queen."""
+EN105,Hancock,Action/Fantasy,6.4,2008,1 Hrs 32 Min,Peter Berg,Hancock is a superhero whose ill-considered behavior regularly causes damage in the millions. He changes when the person he saves helps him improve his public image.
+EN106,Jumper,Action/Sci-Fi,6.1,2008,1 Hrs 28 Min,Doug Liman,A teenager with teleportation abilities suddenly finds himself in the middle of an ancient war between those like him and their sworn annihilators.
+EN107,I Am Number Four,Action/Sci-Fi,6.1,2011,1 Hrs 49 Min,D.J. Caruso,"""Aliens and their Guardians are hiding on Earth from intergalactic bounty hunters. They can only be killed in numerical order, and Number Four is next on the list."""
+EN108,Tron: Legacy,Action/Sci-Fi,6.8,2010,2 Hrs 5 Min,Joseph Kosinski,The son of a virtual world designer goes looking for his father and ends up inside the digital world that his father designed.
+EN109,Oblivion,Action/Sci-Fi,7,2013,2 Hrs 4 Min,Joseph Kosinski,A veteran assigned to extract Earth's remaining resources begins to question what he knows about his mission and himself.
+EN110,Elysium,Action/Drama,6.6,2013,1 Hrs 49 Min,Neill Blomkamp,"""In the year 2154, the very wealthy live on a man-made space station while the rest of the population resides on a ruined Earth."""
+EN111,After Earth,Action/Adventure,5.6,2013,1 Hrs 40 Min,M. Night Shyamalan,"""A crash landing leaves Kitai Raige and his father Cypher stranded on Earth, 1,000 years after events forced humanity's escape."""
+EN112,The Mummy Returns,Action/Adventure,6.4,2001,"2 Hrs 1
+HI001",3 Idiots,"Comedy/Drama,8.4,2009,2 Hrs 50 Min,Rajkumar Hirani,Two friends embark on a quest to find a missing college buddy whose unorthodox approach to life changed their lives."
+HI002,Dangal,Biography/Sport,8.3,2016,2 Hrs 41 Min,Nitesh Tiwari,A former wrestler trains his two daughters to become world-class wrestlers against all odds.
+HI003,Taare Zameen Par,Drama/Family,8.3,2007,2 Hrs 42 Min,Aamir Khan,An 8-year-old boy is thought to be a lazy trouble-maker until a compassionate art teacher discovers he has dyslexia.
+HI004,Swades,Drama,8.2,2004,3 Hrs 30 Min,Ashutosh Gowariker,"A successful Indian scientist working at NASA returns to his village in India to take his nanny back to America, but rediscovers his roots."
+HI005,Gangs of Wasseypur,Crime/Action,8.2,2012,2 Hrs 40 Min,Anurag Kashyap,A clash between a crime family and a coal mining magnate spans three generations in rural India.
+HI006,Sholay,Action/Adventure,8.1,1975,3 Hrs 2 Min,Ramesh Sippy,Two notorious criminals are hired by a police officer to capture a ruthless dacoit (bandit) terrorizing a village.
+HI007,Lagaan,Sport/Musical,8.1,2001,3 Hrs 44 Min,Ashutosh Gowariker,Villagers challenge British officers to a game of cricket to avoid paying the oppressive land tax.
+HI008,Dilwale Dulhania Le Jayenge,Romance/Musical,8,1995,3 Hrs 9 Min,Aditya Chopra,"A young man and woman fall in love during a trip to Europe, but must convince the woman's strict father to allow them to marry."
+HI009,PK,Sci-Fi/Comedy,8.1,2014,2 Hrs 33 Min,Rajkumar Hirani,"An alien lands on Earth and questions religious dogmas and superstitions, bringing about social change."
+HI0010,Andhadhun,Comedy/Thriller,8.2,2018,2 Hrs 19 Min,Sriram Raghavan,A piano player faking blindness witnesses a murder and gets embroiled in a complex web of events.
+HI0011,Zindagi Na Milegi Dobara,Drama/Comedy,8.2,2011,2 Hrs 35 Min,Zoya Akhtar,Three childhood friends take a bachelor trip to Spain that turns into an opportunity to face their fears and redefine their lives.
+HI0012,Drishyam,Thriller/Crime,8.2,2015,2 Hrs 43 Min,Nishikant Kamat,A man resorts to desperate measures to protect his family from the law after his daughter accidentally commits a crime.
+HI0013,Rang De Basanti,Drama,8.1,2006,2 Hrs 47 Min,Rakeysh Omprakash Mehra,"A documentary filmmaker casts five young men to play freedom fighters, which inspires them to rebel against the corruption they see around them."
+HI0014,Munna Bhai M.B.B.S.,Comedy/Drama,8.1,2003,2 Hrs 36 Min,Rajkumar Hirani,A gangster enrolls in a medical college in a bid to fulfill his father's dream and find love.
+HI0015,Chak De! India,Sport/Drama,8.1,2007,2 Hrs 28 Min,Shimit Amin,A disgraced former hockey star coaches the Indian women's national hockey team to victory.
+HI0016,Black Friday,Crime/Drama,8.5,2004,2 Hrs 12 Min,Anurag Kashyap,The film chronicles the events leading up to the 1993 Bombay bombings through the eyes of various characters involved.
+HI0017,A Wednesday!,Thriller/Drama,8.3,2008,1 Hrs 43 Min,Neeraj Pandey,A common man takes the entire city of Mumbai hostage to make a statement against terrorism and bureaucracy.
+HI0018,Badhaai Ho,Comedy/Drama,8,2018,2 Hrs 4 Min,Amit Ravindernath Sharma,The lives of a middle-class family are turned upside down when the mother becomes pregnant unexpectedly.
+HI0019,OMG: Oh My God!,Fantasy/Comedy,8.1,2012,2 Hrs 5 Min,Umesh Shukla,"An atheist files a lawsuit against God after his shop is destroyed by an earthquake, leading to a trial that tests his beliefs."
+HI0020,Bajirao Mastani,Historical/Romance,7.5,2015,2 Hrs 38 Min,Sanjay Leela Bhansali,"The historical romance between the Maratha General Bajirao I and his second wife, Mastani."
+HI0021,Bhaag Milkha Bhaag,Biography/Sport,8.2,2013,3 Hrs 9 Min,Rakeysh Omprakash Mehra,"The life story of Milkha Singh, an Indian athlete who was a world champion runner and an Olympian, known as The Flying Sikh."
+HI0022,Queen,Comedy/Drama,8.1,2013,2 Hrs 26 Min,Vikas Bahl,A conservative girl whose wedding is called off decides to go on her planned honeymoon to Paris and Amsterdam alone.
+HI0023,Neerja,Biography/Thriller,7.6,2016,1 Hrs 54 Min,Ram Madhvani,"The real-life story of flight attendant Neerja Bhanot, who sacrificed her life to save passengers during a terrorist hijacking in 1986."
+HI0024,Mughal-E-Azam,Historical/Romance,8.1,1960,3 Hrs 20 Min,K. Asif,The forbidden love between Mughal Prince Salim and courtesan Anarkali challenges the will of Emperor Akbar.
+HI0025,Paan Singh Tomar,Biography/Sport,8.2,2012,2 Hrs 15 Min,Tigmanshu Dhulia,The true story of a soldier who became a national steeplechase champion but was later forced to become a dacoit (bandit).
+HI0026,Uri: The Surgical Strike,Action/War,8.2,2019,2 Hrs 18 Min,Aditya Dhar,Based on the true events of the 2016 surgical strike by the Indian Army on suspected terrorists in Pakistan.
+HI0027,Gully Boy,Musical/Drama,8,2019,2 Hrs 33 Min,Zoya Akhtar,An aspiring street rapper from the slums of Mumbai uses his rhymes to articulate his feelings about life and poverty.
+HI0028,Tumbbad,Horror/Fantasy,8.2,2018,1 Hrs 44 Min,Rahi Anil Barve,"A man pursues a mysterious ancestral treasure, ignoring the ancient warnings of a powerful but dangerous goddess."
+HI0029,Barfi!,Romance/Comedy,8.1,2012,2 Hrs 30 Min,Anurag Basu,"The story of a deaf and mute man and his relationships with two women, exploring love, loss, and selflessness."
+HI0030,Kahaani,Thriller/Mystery,8.1,2012,2 Hrs 2 Min,Sujoy Ghosh,A pregnant woman travels to Kolkata during the festival of Durga Puja in search of her missing husband.
+HI0031,Dev.D,Romance/Drama,8,2009,2 Hrs 24 Min,Anurag Kashyap,"A modern-day take on Sarat Chandra Chattopadhyay's classic novel *Devdas*, exploring themes of self-destruction and love."
+HI0032,Jab We Met,Romance/Comedy,7.9,2007,2 Hrs 18 Min,Imtiaz Ali,"A depressed businessman and a lively, talkative woman meet on a train and change each other's lives forever."
+HI0033,Hera Pheri,Comedy,8.1,2000,2 Hrs 36 Min,Priyadarshan,Three unemployed men's lives change when they answer a wrong number that leads to a botched kidnapping plot.
+HI0034,Om Shanti Om,Fantasy/Romance,7.8,2007,2 Hrs 49 Min,Farah Khan,"An aspiring actor is killed and reincarnated 30 years later, where he sets out to avenge his own death and find his lost love."
+HI0035,Rockstar,Musical/Romance,7.7,2011,2 Hrs 39 Min,Imtiaz Ali,The journey of a young man who chases his musical dreams and navigates a destructive relationship that fuels his creativity.
+KA001,K.G.F: Chapter 1,Action/Crime,8.2,2018,2 Hrs 35 Min,Prashanth Neel,"A young boy grows up to become a dangerous mercenary who controls the Kolar Gold Fields, the biggest gold mine in the world."
+KA002,Gantumoote,Drama/Romance,8.1,2019,2 Hrs 1 MIn,Roopa Rao,A high school girl experiences her first love and heartbreak in this coming-of-age story set in the 1990s.
+KA003,Kirik Party,Comedy/Romance,8,2016,2 Hrs 44 Min,Rishab Shetty,"A group of engineering students navigate college life, friendships, and relationships through a series of memorable adventures."
+KA004,Ulidavaru Kandanthe,Crime/Mystery,8.5,2014,2 Hrs 17 Min,Rakshit Shetty,"An ambitious journalist pieces together the story of an incident based on different, conflicting perspectives from various witnesses."
+KA005,K.G.F: Chapter 2,Action/Crime,8.3,2022,2 Hrs 48 Min,Prashanth Neel,"Rocky faces his biggest adversary, Adheera, as he tries to maintain his dominance over the gold fields while the government tries to bring him down."
+KA006,RangiTaranga,Thriller/Mystery,8.3,2015,2 Hrs 30 Min,Anup Bhandari,A writer returns to his ancestral village to perform a ritual for his wife's pregnancy and discovers a string of paranormal events.
+KA007,Lucia,Thriller,8.3,2013,2 Hrs 15 Min,Pawan Kumar,A man suffering from insomnia takes part in a clinical trial that allows him to live his dream life when he sleeps.
+KA008,Godhi Banna Sadharana Mykattu,Drama/Family,8.5,2016,2 Hrs 33 Min,Hemanth Rao,"A son searches for his father, who suffers from Alzheimer's disease and goes missing in a crowded city."
+KA009,Mungaru Male,Romance/Musical,7.8,2006,2 Hrs 38 Min,Yogaraj Bhat,"A young man falls in love with a woman he meets while traveling, only to discover she is engaged to someone else."
+KA0010,Thithi,Comedy/Drama,8.5,2015,2 Hrs 0 Min,Raam Reddy,"Three generations of men deal with the aftermath of the death of the family's oldest member, a centenarian, in a village."
+KA0011,Mr. and Mrs. Ramachari,Action/Romance,7.3,2014,2 Hrs 35 Min,Santhosh Ananddram,A hot-headed youth idolizes the character of Ramachari from the movie *Nagarahavu* and falls in love with a strong-willed girl.
+KA0012,Charlie 777,Adventure/Comedy,8.8,2022,2 Hrs 44 Min,Kiranraj K,A lonely factory worker's life is changed forever when an abandoned Labrador puppy named Charlie enters his life.
+KA0013,A,Mystery/Thriller,8,1998,2 Hrs 0 Min,Upendra,"The movie explores a complex love story through non-linear narrative, with the lead actor frequently breaking the fourth wall."
+KA0014,Mayabazar 2016,Comedy/Crime,7.8,2020,2 Hrs 10 Min,Radhakrishna Reddy,Four desperate individuals find their lives intertwined after the demonetization move by the Indian government.
+KA0015,Ondu Motteya Kathe,Comedy/Drama,8,2017,2 Hrs 0 Min,Raj B. Shetty,A bald Kannada lecturer struggles with insecurities and searches for a suitable bride who will accept him as he is.
+KA0016,Dia,Romance/Drama,7.9,2020,2 Hrs 15 Min,K.S. Ashoka,"A woman finds herself caught in a complicated cycle of love, loss, and difficult decisions over several years."
+KA0017,Shiva Manasula Shruti,Romance/Action,7.2,2008,2 Hrs 30 Min,T.S. Nagabharana,A young man struggles with love and societal expectations in a small-town setting.
+KA0018,Simple Agi Ondh Love Story,Romance/Comedy,7.7,2013,2 Hrs 15 Min,Sunil Kumar Desai,"A story about a simple, yet complicated, relationship between two youngsters who meet coincidentally."
+KA0019,Dandupalya,Crime/Thriller,7.9,2012,2 Hrs 17 Min,Srinivasa Raju,A gritty depiction of the true story of the notorious Dandupalya gang involved in robberies and murders.
+KA0020,Kotigobba 2,Action/Thriller,6.7,2016,2 Hrs 32 Min,K.S. Ravikumar,"A man is suspected of being a notorious robber, but he tries to prove his innocence by showing he has a completely different personality."
+KA0021,Bheemasena Nalamaharaja,Family/Drama,7.4,2020,2 Hrs 13 Min,Karthik Saragur,A chef relates his life's experiences and memories through the food he prepares for his comatose wife.
+KA0022,Ugramm,Action/Crime,7.7,2014,2 Hrs 30 Min,Prashanth Neel,A simple mechanic with a dark past is forced to return to a life of violence to protect an innocent girl.
+KA0023,Bell Bottom,Comedy/Crime,8.2,2019,2 Hrs 4 Min,Jayatheertha,"A wannabe detective gets his first major case involving a theft, set in the 1980s."
+KA0024,Yajamana,Action/Drama,6.9,2019,2 Hrs 32 Min,V. Harikrishna,A village man takes on a powerful and ruthless oil lobby that tries to exploit his village's resources.
+KA0025,Nagarahavu (1972),Drama/Action,8,1972,2 Hrs 37 Min,Puttanna Kanagal,"The story of an unconventional college professor and his complex relationship with a student, marking a landmark in Kannada cinema."
+KA0026,Upendra,Thriller/Drama,8,1999,2 Hrs 15 Min,Upendra,A mind-bending psychological film that explores the concepts of 'Naanu' (I) and 'Nanna' (Mine) in a non-linear format.
+KA0027,Mufti,Action/Thriller,7.5,2017,2 Hrs 34 Min,Narthan,An undercover cop infiltrates the gang of a feared crime lord in order to gather evidence against him.
+KA0028,Chaarminar,Romance/Drama,8.1,2013,2 Hrs 29 Min,R. Chandru,"The story of a man who goes from being a struggling village boy to a successful person, only to find his true love missing."
+KA0029,Veera Madakari,Action/Comedy,6.6,2009,2 Hrs 40 Min,Sudeep,"A police inspector discovers he is the look-alike of a dangerous criminal, leading to confusion and an elaborate plan to catch the gangster."
+KA0030,Edegarike,Crime/Thriller,7.9,2012,2 Hrs 2 Min,Sumana Kittur,A movie based on a true-life gangster's story and his realization of the violence surrounding his life.
+KA0032,Love Mocktail,Romance/Comedy,8,2020,2 Hrs 4 Min,Darling Krishna,A man narrates his various attempts at love throughout his life to a young woman he meets during a road trip.
+KA0033,Yashoda,Mystery/Thriller,7.1,2022,2 Hrs 12 Min,Hari and Harish,A pregnant woman working as a surrogate mother uncovers a sinister medical crime involving a powerful organization.
+KA0034,Gharshane (1998),Action/Drama,7.5,1998,2 Hrs 30 Min,P. Vasu,"A young, ambitious police officer sets out to clean up the city by battling ruthless criminals."
+KA0035,Avane Srimannarayana,Adventure/Fantasy,8,2019,3 Hrs 6 Min,Sachin Ravi,"A corrupt, comical police officer tries to solve a decade-old mystery involving a lost treasure in a fictional South Indian town."
+TA001,Vikram Vedha,Action/Thriller,8.2,2017,2 Hrs 27 Min,Pushkar-Gayathri,"A no-nonsense police officer is constantly challenged by a clever gangster, who tells him three stories that blur the line between good and evil."
+TA002,Anbe Sivam,Comedy/Drama,9.1,2003,2 Hrs 40 Min,Sundar C.,"Two strangers with contrasting philosophies are forced to travel together, leading to a profound understanding of life and humanity."
+TA003,Pariyerum Perumal,Drama,8.7,2018,2 Hrs 35 Min,Mari Selvaraj,A student from a marginalized community faces institutional and social barriers when he joins a law college.
+TA004,Vada Chennai,Crime/Action,8.4,2018,2 Hrs 44 Min,Vetrimaaran,A carrom player in North Chennai inadvertently gets involved in a rivalry between two warring local gangs.
+TA005,Soorarai Pottru,Biography/Drama,8.7,2020,2 Hrs 33 Min,Sudha Kongara,The inspiring story of a common man who attempts to launch a low-cost airline service to make air travel affordable for all.
+TA006,Asuran,Action/Drama,8.4,2019,2 Hrs 21 Min,Vetrimaaran,A father goes to extreme lengths to protect his son from powerful local landowners who threaten their lives.
+TA007,Nayakan,Crime/Drama,8.6,1987,2 Hrs 25 Min,Mani Ratnam,"The life of a boy who grows up to become a powerful and feared gangster, inspired by the real-life Bombay mob boss Varadarajan Mudaliar."
+TA008,Soodhu Kavvum,Comedy/Crime,8.3,2013,2 Hrs 15 Min,Nalan Kumarasamy,A small-time kidnapper with four eccentric associates only chooses to kidnap people who will pay exactly 10 million rupees.
+TA009,Mahanadi,Drama,8.9,1994,2 Hrs 30 Min,J. Mahendran,"A man is wrongly accused and imprisoned, leading to the devastating separation and abuse of his family members."
+TA0010,Kaithi,Action/Thriller,8.4,2019,2 Hrs 27 Min,Lokesh Kanagaraj,A newly released prisoner must race against time to save the lives of poisoned police officers while protecting a truck full of seized weapons.
+TA0011,Ghilli,Action/Sport,8.1,2004,2 Hrs 40 Min,Dharani,"A Kabaddi player helps a woman escape a dangerous, ruthless gangster who is obsessed with her."
+TA0012,Enthiran (Robot),Sci-Fi/Action,7.1,2010,2 Hrs 54 Min,S. Shankar,A scientist creates an advanced humanoid robot who falls in love with the scientist's fiancÃƒÂ©e and turns against its creator.
+TA0013,Virumaandi,Action/Drama,8.4,2004,3 Hrs 5 Min,Kamal Haasan,"Two inmates on death row narrate their life stories, revealing two different versions of the same brutal events."
+TA0014,Baasha,Action/Crime,8,1995,2 Hrs 30 Min,Suresh Krishna,"A humble auto-rickshaw driver hides a violent past as a powerful, benevolent gangster in Mumbai."
+TA0015,Ratsasan,Thriller/Crime,8.3,2018,2 Hrs 34 Min,Ram Kumar,An aspiring filmmaker who joins the police force uses his knowledge of criminal psychology to catch a serial killer who targets schoolgirls.
+TA0016,Alaipayuthey,Romance/Musical,8,2000,2 Hrs 36 Min,Mani Ratnam,A couple who elope and marry against their parents' wishes struggle with the reality and challenges of married life.
+TA0017,Thani Oruvan,Action/Thriller,8.4,2015,2 Hrs 39 Min,Mohan Raja,An honest police officer targets a powerful and seemingly invincible corporate criminal mastermind.
+TA0018,Indian,Action,8.1,1996,3 Hrs 1 MIn,S. Shankar,An elderly freedom fighter turns into a vigilante to fight corruption in modern India.
+TA0019,Kaaka Muttai,Comedy/Drama,8.4,2015,1 Hrs 49 Min,M. Manikandan,Two slum children develop a desperate craving to taste pizza after a new pizza parlor opens in their locality.
+TA0020,Muthu,Comedy/Musical,7.6,1995,2 Hrs 45 Min,K.S. Ravikumar,"A faithful, charming servant falls in love with an actress, leading to complications involving his wealthy landlord."
+TA0021,Subramaniapuram,Crime/Drama,8.4,2008,2 Hrs 46 Min,Sasikumar,"A tale of friendship, betrayal, and violence set in a small town during the 1980s."
+TA0022,Karnan,Action/Drama,8.1,2021,2 Hrs 39 Min,Mari Selvaraj,A young man from a marginalized community fights against institutional injustice for the rights of his village.
+TA0023,Mouna Ragam,Romance/Drama,8.1,1986,2 Hrs 28 Min,Mani Ratnam,A woman agrees to an arranged marriage but refuses to acknowledge her husband due to a tragic past love affair.
+TA0024,Kabali,Action/Crime,7.1,2016,2 Hrs 32 Min,Pa. Ranjith,A former Malaysian gangster is released from prison and sets out to protect his family and his community from rivals.
+TA0025,Pithamagan,Crime/Drama,8.1,2003,2 Hrs 3 Min,Bala,The unlikely friendship between a village gravedigger raised in a cremation ground and an audacious small-time hustler.
+TA0026,Vishwaroopam,Spy/Thriller,8.2,2013,2 Hrs 44 Min,Kamal Haasan,"A Kathak dancer's wife seeks divorce, leading to the revelation that her husband is a highly trained RAW agent on a dangerous mission."
+TA0027,Theeran Adhigaaram Ondru,Action/Thriller,8.2,2017,2 Hrs 37 Min,H. Vinoth,"Based on a real-life police operation, an honest cop tracks down a ruthless gang of highway robbers across different states."
+TA0028,Aaranya Kaandam,Crime,8.4,2010,1 Hrs 53 Min,Thiagarajan Kumararaja,"A non-linear story involving a veteran gangster, his jealous deputy, a runaway girl, and a bag of cocaine."
+TA0029,Kaakha Kaakha,Action/Thriller,8.1,2003,2 Hrs 32 Min,Gautham Vasudev Menon,"A dedicated police officer falls in love with a school teacher, but their life is turned upside down when he targets a notorious gangster."
+TA0030,Kannathil Muthamittal,War/Drama,8.3,2002,2 Hrs 15 Min,Mani Ratnam,A nine-year-old girl learns she is adopted and travels to Sri Lanka during the civil war to find her biological mother.
+TA0031,Sivaji: The Boss,Action/Comedy,7.5,2007,3 Hrs 5 Min,S. Shankar,"An NRI returns to India to start a charitable trust but faces major corruption, forcing him to fight back in a unique way."
+TA0032,Jigarthanda,Comedy/Crime,8.1,2014,2 Hrs 55 Min,Karthik Subbaraj,An aspiring director plans to make a realistic gangster film by shadowing a notorious Madurai gangster.
+TA0033,Chennai 600028,Sport/Comedy,7.9,2007,2 Hrs 29 Min,Venkat Prabhu,"The story revolves around two rival street cricket teams, their friendships, and their local rivalries."
+TA0034,Petta,Action/Drama,7.3,2019,2 Hrs 51 Min,Karthik Subbaraj,"A college hostel warden, who is beloved by the students, faces a threat from a powerful gangster he thought he had escaped from."
+TA0035,Sarpatta Parambarai,Sport/Drama,8.7,2021,2 Hrs 54 Min,Pa. Ranjith,A talented young man from the Sarpatta boxing clan enters the competitive world of boxing in North Madras during the 1970s.
+TE001,Baahubali: The Beginning,Action/Fantasy,8,2015,2 Hrs 39 Min,S. S. Rajamouli,A young man learns about his royal heritage and destiny after discovering an ancient kingdom hidden by a waterfall.
+TE002,Jersey,Sport/Drama,8.5,2019,2 Hrs 37 Min,Gowtam Tinnanuri,A talented but failed cricketer decides to return to the sport in his late thirties to fulfill his son's wish.
+TE003,Arjun Reddy,Romance/Drama,8.1,2017,3 Hrs 6 Min,Sandeep Reddy Vanga,A brilliant but short-tempered surgeon spirals into self-destruction after his fiancÃƒÂ©e is forced to marry another man.
+TE004,Rangasthalam,Action/Drama,8.2,2018,2 Hrs 59 Min,Sukumar,A hearing-impaired village man fights against the oppressive and corrupt local political leader.
+TE005,Eega,Fantasy/Action,7.7,2012,2 Hrs 14 Min,S. S. Rajamouli,A murdered man is reincarnated as a housefly and seeks revenge on the wealthy man who killed him.
+TE006,C/o Kancharapalem,Drama,8.7,2018,2 Hrs 29 Min,Venkatesh Maha,Four unconventional love stories intertwine across different ages and societal norms in a small town.
+TE007,Pelli Choopulu,Romance/Comedy,8.1,2016,1 Hrs 57 Min,Tharun Bhascker Dhaassyam,"A lazy, ambitious chef and a strong-willed MBA graduate meet for an arranged marriage and decide to start a food truck business together."
+TE008,Sankarabharanam,Musical/Drama,8.5,1980,2 Hrs 24 Min,K. Viswanath,"The story of a classical music teacher and his relationship with a young woman, highlighting the decline of traditional arts."
+TE009,Mahanati,Biography/Drama,8.5,2018,2 Hrs 57 Min,Nag Ashwin,"The life story of legendary South Indian actress Savitri, chronicling her rise to stardom and her tragic downfall."
+TE0010,Mayabazar,Fantasy,9,1957,3 Hrs 12 Min,K. V. Reddy,"A classic mythological tale revolving around the marriage of Abhimanyu and Sasirekha, orchestrated by Lord Krishna."
+TE0011,Srimanthudu,Action/Drama,7.5,2015,2 Hrs 38 Min,Koratala Siva,A young billionaire adopts his ancestral village to bring about development and fight against local corruption.
+TE0012,Gamyam,Adventure/Drama,8.2,2008,2 Hrs 27 Min,Krish Jagarlamudi,"A wealthy man and a thief embark on an unexpected journey together, learning profound lessons about life and companionship."
+TE0013,Vedam,Drama,8.1,2010,2 Hrs 10 Min,Krish Jagarlamudi,"The intersecting lives of five individuals from different walks of life, all connected by a single event in the city."
+TE0014,Kshana Kshanam,Thriller/Comedy,8.1,1991,2 Hrs 20 Min,Ram Gopal Varma,A woman and a thief are chased by the police and a gang over a bag containing money and valuable documents.
+TE0015,Sye,Sport/Action,7.4,2004,2 Hrs 30 Min,S. S. Rajamouli,Two college rugby teams settle their differences through a high-stakes match to save their college ground from a gangster.
+TE0016,Pokiri,Action/Thriller,7.9,2006,2 Hrs 45 Min,Puri Jagannadh,A ruthless killer who claims to be working for a gangster is actually an undercover police officer on a mission.
+TE0017,Missamma,Comedy/Drama,7.8,1955,2 Hrs 40 Min,L. V. Prasad,A job advertisement leads to a case of mistaken identity and comedic situations between an unemployed musician and a teacher.
+TE0018,Agent Sai Srinivasa Athreya,Comedy/Mystery,8.5,2019,2 Hrs 28 Min,Swaroop RSJ,"A small-time detective and his assistant stumble upon a massive case of mysterious, linked murders."
+TE0019,Pushpa: The Rise - Part 1,Action/Crime,7.6,2021,2 Hrs 59 Min,Sukumar,"The rise of a low-wage laborer in the red sandalwood smuggling syndicate, challenging the powerful operators."
+TE0020,Godavari,Romance/Drama,8.1,2006,2 Hrs 25 Min,Sekhar Kammula,"Two strangers with opposing personalities meet on a boat journey down the Godavari river, leading to an unexpected romance."
+TE0021,Oopiri,Drama/Comedy,8.1,2016,2 Hrs 33 Min,Vamsi Paidipally,The unique and heartwarming bond between a wealthy quadriplegic man and his street-smart caregiver.
+TE0022,Khaidi,Action/Crime,8,1983,2 Hrs 20 Min,A. Kodandarami Reddy,"A forest officer is framed and sent to prison, where he plots his escape and revenge against the powerful villain."
+TE0023,Gharshana (1993),Action/Drama,7.9,1993,2 Hrs 35 Min,Maniratnam,An intense cat-and-mouse game between an honest and determined police officer and a ruthless gangster.
+TE0024,Mirchi,Action/Drama,7.3,2013,2 Hrs 35 Min,Koratala Siva,"A man with a non-violent philosophy attempts to reform a violent, feuding family with love and understanding."
+TE0025,Nenokkadine,Thriller,8,2014,2 Hrs 40 Min,Sukumar,"A rock star suffers from psychological trauma and believes his parents were murdered, leading him on a quest for justice."
+TE0026,Chitram,Romance/Drama,8.3,2000,2 Hrs 20 Min,Teja,"The story of two teenagers who fall in love and decide to live together, exploring the challenges and consequences of their decision."
+TE0027,Athadu,Action/Comedy,8.2,2005,2 Hrs 50 Min,Trivikram Srinivas,"A professional assassin hides in a family under a false identity after a failed assignment, and finds happiness there."
+TE0028,Ee Nagaraniki Emaindi,Comedy/Drama,7.8,2018,2 Hrs 20 Min,Tharun Bhascker Dhaassyam,"Four childhood friends travel to Goa for a bachelor party, grappling with their unfulfilled dreams and reality."
+TE0029,Arundhati,Fantasy/Horror,7.4,2009,2 Hrs 17 Min,Kodi Ramakrishna,"A woman who is the look-alike of her great-grandmother must take on a powerful, evil spirit that terrorizes her family."
+TE0030,Businessman,Action/Crime,7.2,2012,2 Hrs 10 Min,Puri Jagannadh,A ruthless man arrives in Mumbai with the sole goal of becoming the city's most powerful mafia don.
+TE0031,Shatamanam Bhavati,Family/Romance,7.2,2017,2 Hrs 17 Min,Satish Vegesna,"An elderly couple invites their children and grandchildren, who live abroad, back to their village to celebrate a family function."
+TE0032,Fidaa,Romance/Comedy,7.7,2017,2 Hrs 27 Min,Sekhar Kammula,"An NRI doctor falls in love with a feisty, independent woman from a traditional Telangana village."
+TE0033,Yevade Subramanyam,Adventure/Drama,7.6,2015,2 Hrs 17 Min,Nag Ashwin,"An ambitious, corporate-minded man goes on a life-changing journey to the Himalayas, finding himself along the way."
+TE0034,Okkadu,Action/Romance,7.9,2003,2 Hrs 40 Min,Gunasekhar,"A Kabbadi player saves a girl from a powerful faction leader and takes her to his home, where they are protected by his family."
+TE0035,Magadheera,Fantasy/Action,7.7,2009,2 Hrs 50 Min,S. S. Rajamouli,The story of two lovers who are separated by death in the 17th century and are reincarnated 400 years later to fulfill their love.
+ML001,Drishyam,Thriller/Crime,8.3,2013,2 Hrs 40 Min,Jeethu Joseph,A common man covers up a crime committed by his family and goes to extreme lengths to protect them from the police investigation.
+ML002,Kumbalangi Nights,Drama,8.5,2019,2 Hrs 15 Min,Madhu C. Narayanan,The story of four struggling and dysfunctional brothers who live together in a remote village near Kochi.
+ML003,Kireedam,Drama,8.4,1989,2 Hrs 10 Min,Sibi Malayil,A young man's dream of becoming a police officer is shattered when he is forced to fight a local goon to protect his father.
+ML004,Devasuram,Action/Drama,8.1,1993,2 Hrs 40 Min,I. V. Sasi,"A privileged, arrogant feudal lord loses his wealth and power and is forced to rebuild his life after a tragic family revelation."
+ML005,Premam,Romance,8.3,2015,2 Hrs 45 Min,Alphonse Puthren,A three-part story chronicling a young man's journey through different phases of romance and heartbreak from his school days to adulthood.
+ML006,Manichitrathazhu,Horror/Comedy,8.6,1993,2 Hrs 48 Min,Fazil,A psychiatrist is called to a haunted ancestral mansion to treat a woman exhibiting symptoms of multiple personality disorder.
+ML007,Narasimham,Action/Drama,7.6,2000,2 Hrs 45 Min,Shaji Kailas,"A powerful, charismatic man is released from jail and intervenes in a legal battle to help an old family friend."
+ML008,Bangalore Days,Romance/Comedy,8.3,2014,3 Hrs 0 Min,Anjali Menon,"The lives of three cousins who move to Bangalore and navigate love, marriage, and career challenges."
+ML009,Oru Vadakkan Veeragatha,Action/Historical,8.7,1989,2 Hrs 30 Min,Hariharan,"A reinterpretation of the legendary tale of Chekavar, an outcast warrior, challenging the existing ballad's narrative."
+ML0010,Moothon,Action/Drama,8,2019,1 Hrs 53 Min,Geetu Mohandas,"A young boy from Lakshadweep travels to Mumbai in search of his elder brother, who left years ago."
+ML0011,Peranbu,Drama,8.9,2018,2 Hrs 30 Min,Ram,"A single father struggles to raise his daughter, who has cerebral palsy, while coping with the challenges of her adolescence."
+ML0012,Anandam,Romance/Comedy,7.7,2016,2 Hrs 16 Min,Ganesh Raj,The story of a group of engineering students and their adventures during a four-day college industrial visit.
+ML0013,Mumbai Police,Thriller/Mystery,8,2013,2 Hrs 6 Min,Rosshan Andrrews,A police officer suffers amnesia after an accident and has to re-investigate the murder of his own colleague that he solved previously.
+ML0014,Traffic,Thriller/Drama,8.5,2011,1 Hrs 59 Min,Rajesh Pillai,A non-linear story of interconnected events where a few Hrs determine the fate of several people involved in a crucial organ transport.
+ML0015,Ayyappanum Koshiyum,Action/Drama,8,2020,3 Hrs 0 Min,Sachy,"A retired Havildar and a police officer engage in an egoistic battle after a minor, avoidable conflict escalates into a major feud."
+ML0016,Vandanam,Romance/Comedy,8,1989,2 Hrs 30 Min,Priyadarshan,A police officer falls in love with the daughter of a notorious criminal he is hunting.
+ML0017,Action Hero Biju,Action/Drama,7.5,2016,2 Hrs 25 Min,Abrid Shine,A realistic portrayal of the daily life and challenges faced by a police sub-inspector in Kerala.
+ML0018,Thondimuthalum Driksakshiyum,Comedy/Drama,8.4,2017,2 Hrs 17 Min,Dileesh Pothan,A newly married couple seeks help from the police after the woman's gold chain is stolen by a petty thief.
+ML0019,Spadikam,Action/Drama,8.1,1995,2 Hrs 40 Min,Bhadran,"A difficult relationship between a brilliant but rebellious son and his strict, traditionalist father."
+ML0020,Njan Prakashan,Comedy,8.1,2018,2 Hrs 8 Min,Sathyan Anthikad,A young man who constantly tries to find shortcuts to success finally realizes the value of hard work.
+ML0021,Godfather,Comedy/Drama,8.2,1991,2 Hrs 30 Min,Siddique-Lal,The conflict between two prominent families led by matriarchs who vow to never let their descendants marry.
+ML0022,Kilukkam,Romance/Comedy,8.3,1991,2 Hrs 30 Min,Priyadarshan,"A tourist guide mistakes a mentally challenged woman for his boss's relative, leading to comedic situations."
+ML0023,Minnaram,Romance/Drama,7.8,1994,2 Hrs 20 Min,Priyadarshan,A young couple who plans to marry faces challenges when the woman claims to be pregnant with another man's child.
+ML0024,Iyobinte Pusthakam,Historical/Action,7.8,2014,2 Hrs 28 Min,Amal Neerad,"The story of a family patriarch and his three sons in Munnar, Kerala, spanning generations of conflict and power struggles."
+ML0025,Pattom Pole,Romance/Comedy,6.1,2013,2 Hrs 15 Min,Alphonse Puthren,"The story of a couple who breaks up but are forced to travel together, realizing their love again along the way."
+ML0026,Chappa Kurishu,Thriller/Drama,7.5,2011,2 Hrs 10 Min,Sameer Thahir,The lives of a wealthy businessman and a poor man intersect when they accidentally swap their mobile phones.
+ML0027,Vasantham,Romance/Drama,8,1983,2 Hrs 15 Min,K. G. George,"A realistic portrayal of love, marriage, and infidelity in the lives of middle-class couples."
+ML0028,Aadu Oru Bheekara Jeeviyanu,Comedy,7.9,2015,2 Hrs 15 Min,Mithun Manuel Thomas,A group of misfits and a trained goat become involved in hilarious chaos after winning a tug-of-war competition.
+ML0029,Njaan Marykutty,Drama,7.2,2018,2 Hrs 4 Min,Ranjith Sankar,The journey of a transsexual person who battles societal prejudice and systemic hurdles to achieve her dreams.
+ML0030,Kappela,Romance/Drama,7.5,2020,1 Hrs 57 Min,Musthafa,"A small-town girl falls in love with a man she only knows through phone calls, leading to a complex triangle when she meets another man."
+ML0031,Sudani from Nigeria,Sport/Drama,8.3,2018,2 Hrs 15 Min,Zakariya Mohammed,A Nigerian footballer comes to a small village in Kerala to play in a local football tournament and faces unforeseen circumstances.
+ML0032,Dasharatham,Drama,7.9,1989,2 Hrs 20 Min,Sibi Malayil,"A wealthy, arrogant man seeks to have a child through a surrogate mother to inherit his property."
+ML0033,Drishyam 2,Thriller/Crime,8.4,2021,2 Hrs 33 Min,Jeethu Joseph,"The sequel follows the family six years later, showing how they cope with the secret of the murder they tried to cover up."
+ML0034,Mayanadi,Romance/Drama,8,2017,2 Hrs 17 Min,Aashiq Abu,An ambitious actress and a young criminal on the run try to rebuild their lives and relationship amid threats from the police.
+ML0035,Ennu Ninte Moideen,Biography/Romance,8.1,2015,2 Hrs 45 Min,R. S. Vimal,"The true, tragic story of a Hindu man and a Muslim woman whose decades-long love story was thwarted by societal and religious barriers."
